@@ -38,10 +38,10 @@
     position: absolute;
     inset: 0;
     z-index: 0;
-    /* Optional: eigenes Bild unter resources/img/winter_bg.jpg ablegen.
-       Ohne Bild greift der Farbverlauf als Fallback. */
+    /* Bild: resources/img/winter_bg.png (1920x1058).
+       Fehlt die Datei, greift der Farbverlauf als Fallback. */
     background:
-        url("resources/img/winter_bg.jpg") center / cover no-repeat,
+        url("resources/img/winter_bg.png") center / cover no-repeat,
         radial-gradient(ellipse at 50% 120%, #2C5C80 0%, transparent 60%),
         linear-gradient(180deg, #08111B 0%, #12263A 100%);
     filter: brightness(0.7) saturate(0.9);
