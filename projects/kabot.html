@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitchi | KaBot</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/winter.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/resources/img/icon.png?v=1.2">
+    <link rel="apple-touch-icon" href="/resources/img/icon.png">
+    <script src="/index.js"></script>
+</head>
+<body class="body-lines">
+
+    <div id="cursor-follower" class="cursor-follower"></div>
+
+    <nav class="locbar">
+        <div class="locbar_links">
+            <a href="/index.html#hero" class="locbar_text">Home</a>
+            <a href="/index.html#aboutme" class="locbar_text">About me</a>
+        </div>
+
+        <a href="/index.html" class="locbar_brand">PITCHI</a>
+
+        <div class="locbar_links">
+            <a href="/index.html#projects" class="locbar_text active">Projects</a>
+            <a href="/index.html#videos" class="locbar_text">Videos</a>
+            <a href="/index.html#links" class="locbar_text">Links</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="badge">Discord Bot</div>
+        <img src="/resources/img/kabot.png" alt="KaBot Icon" class="project_icon_large">
+        <h1>Ka<span class="highlight">Bot</span></h1>
+        <p>A powerful Discord bot that joins Kahoot games with multiple bots at once. Perfect for testing or filling lobbies.</p>
+        <div class="hero_btns">
+            <a href="https://discord.gg/rkNMnVGH6J" target="_blank" class="btn_primary">
+                Get from Discord Server
+            </a>
+            <a href="https://discord.gg/Tw7qx4Z9RN" class="btn_secondary">Support Discord</a>
+        </div>
+    </header>
+
+    <section class="section alt_bg">
+        <div class="container">
+            <div class="grid_2col">
+                <div class="text_block">
+                    <h2 class="section_title" style="text-align: left; margin-bottom: 1.5rem;">What is KaBot?</h2>
+                    <p>KaBot is a Discord bot that allows you to send multiple bots into a Kahoot game with a single command. Simply enter a name, the amount of bots and the game PIN – and the bots join automatically.</p>
+                    <br>
+                    <p>It was built for easy testing, filling lobbies or just having fun with friends. The bot is fast, reliable and supports multiple users at the same time.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="highlight" style="margin-bottom: 1rem;">Core Features</h3>
+                    <ul class="feature_list">
+                        <li><strong>Multi-Bot Support:</strong> Send up to 100 bots with one command.</li>
+                        <li><strong>Simple Command:</strong> Just use <code>/sendbots</code>.</li>
+                        <li><strong>Fast Joining:</strong> Bots join quickly and stay in the game.</li>
+                        <li><strong>Multi-User Ready:</strong> Multiple people can use the bot at the same time.</li>
+                        <li><strong>Smart Detection:</strong> Automatically detects if a game PIN is valid.</li>
+                        <li><strong>Public Bot:</strong> Invite it to any server.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section_title">How to use</h2>
+            
+            <p style="text-align: center; max-width: 650px; margin: 0 auto 2.5rem auto; color: var(--text-muted);">
+                After inviting the bot to your Discord server, simply use the slash command below.
+            </p>
+
+            <div class="config_container">
+                <div class="config_header">
+                    <span>/sendbots</span>
+                </div>
+                <pre id="configCode">/sendbots name:YourName amount:10 gameid:1234567
+
+Parameters:
+• name     → Base name of the bots (e.g. "Test" → Test1, Test2, Test3...)
+• amount   → How many bots should join (1–100)
+• gameid   → The Kahoot Game PIN</pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt_bg">
+        <div class="container" style="text-align: center;">
+            <h2 class="section_title">Why KaBot?</h2>
+            <div class="grid">
+                <div class="links_card">
+                    <h4>Fast</h4>
+                    <p style="color: var(--text-muted);">Bots join within seconds</p>
+                </div>
+                <div class="links_card">
+                    <h4>Reliable</h4>
+                    <p style="color: var(--text-muted);">Detects invalid game PINs</p>
+                </div>
+                <div class="links_card">
+                    <h4>Multi-User</h4>
+                    <p style="color: var(--text-muted);">Several people can use it at once</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2 class="section_title">Get KaBot</h2>
+            <p style="max-width: 600px; margin: 0 auto 2rem auto; color: var(--text-muted);">
+                Invite KaBot to your Discord server and start joining Kahoot games in seconds.
+            </p>
+            <div class="hero_btns" style="justify-content: center;">
+                <a href="HIER_DEINEN_INVITE_LINK_EINFÜGEN" target="_blank" class="btn_primary">
+                    Invite KaBot
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pitchi (websup@pitchi.de, @pitchi777 - Discord)</p>
+    </footer>
+
+</body>
+</html>

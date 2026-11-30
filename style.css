@@ -195,13 +195,13 @@ html {
 }
 
 .badge {
-    background: rgba(217, 138, 77, 0.1);
+    background: rgba(77, 166, 217, 0.1);
     color: var(--accent);
     padding: 0.5rem 1.2rem; 
     border-radius: 50px;
     font-size: 0.75rem;
     margin-bottom: 1.5rem;
-    border: 1px solid rgba(217, 138, 77, 0.2);
+    border: 1px solid rgba(77, 166, 217, 0.1);
 }
 
 .hero h1 {
